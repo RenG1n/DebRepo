@@ -5,14 +5,14 @@ Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: DebRepo jailbreak repository by RenG1n
-Date: Fri, 27 Nov 2026 18:16:55 UTC
+Date: Sun, 06 Dec 2026 19:00:12 UTC
 
 MD5Sum:
- c7104dc34d8aacd2e840bf7f9cf5cc2d            63747 Packages
- 4bacaea1b2394fe4cf0967b8f374bfbb            21229 Packages.gz
+ 36c282fc03b06e987b7f96aa6e5a3edf            64381 Packages
+ 8b2a5208af2537979bde9d7cc4fe61d7            21544 Packages.gz
 SHA256:
- f0e91c198222d16fed8dd2d1467159aa6545a027a27fc19904700348fc4020a8            63747 Packages
- 4ea3b515f33d772c5e29cfb3c12a3a00c1d4724ce45da6d84da1090b01131b58            21229 Packages.gz
+ fc1db89eeb1877d33d7c8e9abf9f6525655a0bcf41c3810be37cb7baf54e47df            64381 Packages
+ c2a2d56495300a9d8d518e024eb0b965f305333af7c646c6f63ffd70d78d2c49            21544 Packages.gz
 SHA512:
- 8fc805aa8111aecaaf2ea2c8180bc874dd70748062cb38747d80c8dfd09b02e19d386de5b54419845339996983ff19d275e792c7aa59137b6194cce4bca4c2f5            63747 Packages
- 9fc712f37814db8e8a4a363baa9a7ddad973b2b87b2156ef7226bb40cccdf54924a18ea1a1f22c07a1c7cabdd4e53cc95071c3fdcf8b442b6f1d773ecc95c7fa            21229 Packages.gz
+ 450e67935493b8f595cffa9a36b6e9e067a1e6aeefca75ab3ae7625309d327446d2bc7e6bed2cd57cbc9e27450cc8992a60048f613796bd6458890f8c434a3de            64381 Packages
+ d10cb20b8fe03746db00791456e10a105d9d97a385c3d5733610202b535a8fd39aa9e2f55f236d6347374e386f2a91c6134ddb10b54721c4a803fc584734b1a4            21544 Packages.gz

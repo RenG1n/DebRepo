@@ -647,6 +647,23 @@ SHA1: 677bae75af27ed30af0934048c439565498a1908
 SHA256: 3bed517bf606e7849632b96a727fb1f4e105f6c70d8007dfc4f6789681db98f9
 SHA512: 527066c37324d08338104cf476b345b85034118d7cb34d711bcbd48f6ef06ebe9d3008adc68d8f68eb1e666100afce2e8562c3cf77bc3e26547e90b8ade8b3a7
 
+Package: com.vlesscore.app
+Name: vless-core
+Version: 0.6.6-1
+Architecture: iphoneos-arm
+Description: TCP proxy app for VLESS, Trojan, VMess, Shadowsocks and SOCKS5
+Maintainer: notfence
+Author: notfence
+Section: Networking
+Priority: optional
+Depends: firmware (>= 5.0)
+Filename: ./pool/com.vlesscore.app_iphoneos-arm.deb
+Size: 12052400
+MD5sum: 6268eb47763230279bb1acec1c078b2d
+SHA1: 8c80c766052c81172331af4d4a3d641f2b42e4ea
+SHA256: aa47a2914ed3630590ac21e2014c26120e0e25951fe6a59dbe594528872b62ab
+SHA512: 281b6bbf3f53a428b8ac53febe8aadcfeed9ab53561c3a5f8ff29e8638369d5ceaec2a30eb30f6ec5323fc85884bd5c90a58a2be151c7bd915a9c171dc06f458
+
 Author: Kiet Ha <kaitouiet@gmail.com>
 Maintainer: BigBoss <bigboss@thebigboss.org>
 Name: CompactDate
