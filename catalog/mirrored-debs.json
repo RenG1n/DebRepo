@@ -1,6 +1,6 @@
 {
   "generated_from": "Packages",
-  "count": 67,
+  "count": 69,
   "note": "Пакеты, реально размещённые в pool/ и включённые в индекс DebRepo.",
   "packages": [
     {
@@ -806,6 +806,30 @@
       "size": 232256,
       "sha256": "c37aae4fd62c5598fac4b6c2aab519a475404586f506c5324d7d0e9686c613e6",
       "filename": "./pool/cocoatop64_2.2.3.deb"
+    },
+    {
+      "name": "Senko",
+      "package": "com.senko.daemon",
+      "version": "4.5.0-stable",
+      "architecture": "all",
+      "section": "Networking",
+      "developer": "sqmrak",
+      "depends": "firmware (>= 4.3)",
+      "size": 28572828,
+      "sha256": "93bb4236ec68ab221536e2b2f56683505c591a9162271d0a47708b4f06c15d49",
+      "filename": "./pool/senko-v4.5.0-stable.deb"
+    },
+    {
+      "name": "Kodi-iOS (64-bit)",
+      "package": "org.xbmc.kodi-ios64",
+      "version": "18.9-0",
+      "architecture": "iphoneos-arm",
+      "section": "Multimedia",
+      "developer": "Team-Kodi",
+      "depends": "firmware (>= 9.0)",
+      "size": 67738296,
+      "sha256": "9ae4448c5d3d6bdfd2c3783db18deb27c65d155fe925e3cce96278d9c98c67d5",
+      "filename": "./pool/org.xbmc.kodi-ios_18.9-0_iphoneos-arm64.deb"
     }
   ]
 }
