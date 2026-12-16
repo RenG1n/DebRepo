@@ -29,6 +29,8 @@ rootful-окружение (unc0ver/Chimera) и кладёт приложени�
 - **AppStore++** (`com.cokepokes.appstoreplusplus`) — бесплатный, но
   проприетарный и не предназначен для перепаковки/зеркалирования; официальный
   источник: https://cokepokes.github.io/
-- **AppSync Unified** — в репозитории уже есть сборка `ai.akemi.appsyncunified`
-  116.0, но это rootless-пакет `iphoneos-arm64`, несовместимый с rootful
-  iOS 12.5.8. Официальный источник для iOS 12: https://apt.akemi.ai/
+- **AppSync Unified** — заменён на официальную rootful-сборку
+  `ai.akemi.appsyncunified` 116.0 `iphoneos-arm` из релиза
+  https://github.com/akemin-dayo/AppSync/releases/tag/116.0
+  (Depends: firmware >= 5.0, <= 18.2; файлы в `/Library/MobileSubstrate` и
+  `/usr/bin`). Подходит для iPhone 6 / iOS 12.5.8 (rootful).

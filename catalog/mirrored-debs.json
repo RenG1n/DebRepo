@@ -139,13 +139,13 @@
       "name": "AppSync Unified",
       "package": "ai.akemi.appsyncunified",
       "version": "116.0",
-      "architecture": "iphoneos-arm64",
+      "architecture": "iphoneos-arm",
       "section": "Tweaks",
       "developer": "Karen/あけみ, Linus Yang <karen@akemi.ai>",
       "depends": "firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)",
-      "size": 49472,
-      "sha256": "2bdaac72a6d1b006309b7dd28f51b1e3d351d3d8758fc9f08ca670f1d71eb382",
-      "filename": "./pool/ai.akemi.appsyncunified_116.0_iphoneos-arm64.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb"
+      "size": 51658,
+      "sha256": "0036f28fcbdb165d4f58968a237ca9fe7b6ed33fea25b9a5eb1fc141f6bf5a09",
+      "filename": "./pool/ai.akemi.appsyncunified_116.0_iphoneos-arm.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb"
     },
     {
       "name": "BadgeMeNot",
