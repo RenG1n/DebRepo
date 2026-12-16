@@ -1220,6 +1220,29 @@ SHA1: 018ccd5f56ddd90d3ba3a391e5cf6c7ddce2bae9
 SHA256: aa7417489ad4d823713905347804b3fd1f481b710ec2512bed9d22b356875454
 SHA512: 6895c00359a1db6557967d3f796e2470c208daee9743dbbfe049820ede8e1c461df71b22158a4624424726748bf19650929cc117e44e3a790ef2a2dfef5cf87a
 
+Package: org.xbmc.kodi-ios64
+Name: Kodi-iOS (64-bit)
+Pre-Depends: cy+cpu.arm64
+Conflicts: org.xbmc.kodi-ios
+Replaces: org.xbmc.kodi-ios
+Priority: Extra
+Depends: firmware (>= 9.0)
+Version: 18.9-0
+Architecture: iphoneos-arm
+Installed-Size: 193132
+Description: Kodi Entertainment Center for iOS
+Homepage: http://kodi.tv/
+Maintainer: Memphiz
+Author: Team-Kodi
+Section: Multimedia
+Icon: file:///Applications/Kodi.app/AppIcon57x57.png
+Filename: ./pool/org.xbmc.kodi-ios_18.9-0_iphoneos-arm64.deb
+Size: 67738296
+MD5sum: cc423237eca19e979f6ab8f53889640a
+SHA1: b317f55029ed02a2c9e5bc5afa843ab699d392fe
+SHA256: 9ae4448c5d3d6bdfd2c3783db18deb27c65d155fe925e3cce96278d9c98c67d5
+SHA512: 2e709235a4aad9370a06db0f90473d8c81ab15ee211f577c169624b73e451559e64513b470adc10c5324c22d5d7bcba444d4af8caf91face3cb5a7f58fe6051f
+
 Name: PasscodeComesFirst
 Package: com.ahrabie.passcodecomesfirst
 Priority: optional
@@ -1326,6 +1349,23 @@ MD5sum: 3185072c9e36994ba1263876e34a5a88
 SHA1: 527fdf87b1a9a44575c38c2d52eb22ddc56ab288
 SHA256: 05c22ecf6464b7b258f744dafcee406315fabb393876680fef33053a16c5130b
 SHA512: 46b1f5659dd176762efe916785ea8f9b451c47ef139aeaa7f730f0e4a57e0b7d70f0653dc86ccac6d6dfaa9070e83659a7102b6cb2d0c0083e897beffdc04eaf
+
+Package: com.senko.daemon
+Name: Senko
+Version: 4.5.0-stable
+Architecture: all
+Description: VLESS and AmneziaWG client for jailbroken iOS 4.3-16 (armv7 + arm64 + arm64e)
+Maintainer: sqmrak
+Author: sqmrak
+Section: Networking
+Priority: optional
+Depends: firmware (>= 4.3)
+Filename: ./pool/senko-v4.5.0-stable.deb
+Size: 28572828
+MD5sum: 8ab80cacb93ac65f5bd6c123d7562c25
+SHA1: d8d54ede4d771fb738285ec62ed3b767ad8a4d3c
+SHA256: 93bb4236ec68ab221536e2b2f56683505c591a9162271d0a47708b4f06c15d49
+SHA512: 0eb54b031eccd344ffc4442f081302a8de902c5d88e158dbf72ebc56bab48d8787402bddd08b2ef002ce10bf9822f3a6454eefbcf6397f8b1e5c9f9c52807dd7
 
 Author: iCraze <icrazeios@protonmail.com>
 Maintainer: BigBoss <bigboss@thebigboss.org>
