@@ -1,4 +1,4 @@
-# DebRepo
+# DebPacketer
 [![TikTok](https://img.shields.io/badge/🎬-TikTok-black)](https://tiktok.com/@_1m_05_)
 
 Автоматический APT-репозиторий для Sileo/Cydia от RenG1n.
@@ -17,7 +17,7 @@ GitHub Actions автоматически:
 
 После настройки Pages адрес будет:
 
-https://reng1n.github.io/DebRepo/
+https://reng1n.github.io/debpacketer/
 
 `Packages`, `Packages.gz` и `Release` вручную редактировать не нужно.
 
