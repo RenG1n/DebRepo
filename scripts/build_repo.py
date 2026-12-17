@@ -17,7 +17,7 @@ POOL = ROOT / "pool"
 
 def read_ar(path):
     data = path.read_bytes()
-    if not data.startswith(b"!<arch>\\n"):
+    if not data.startswith(b"!<arch>\n"):
         raise ValueError("not a Debian ar archive")
 
     pos = 8
@@ -27,7 +27,7 @@ def read_ar(path):
             raise ValueError("truncated ar member header")
 
         header = data[pos:pos + 60]
-        if header[58:60] != b"`\n":
+        if header[58:60] != bytes((96, 10)):
             raise ValueError("invalid ar member header")
 
         raw_name = header[0:16].decode("utf-8", "replace").strip()
@@ -102,8 +102,8 @@ def parse_control(text):
     current_key = None
 
     for line in text.splitlines():
-        if line.startswith((" ", "\\t")) and current_key:
-            fields[current_key] += "\\n" + line
+        if line.startswith((" ", "\t")) and current_key:
+            fields[current_key] += "\n" + line
         elif not line.strip():
             continue
         elif ":" in line:
@@ -149,7 +149,7 @@ def build_package_entry(deb):
             f"SHA512: {digest(deb, 'sha512')}",
         ]
     )
-    return fields, "\\n".join(lines)
+    return fields, "\n".join(lines)
 
 
 def main():
@@ -187,9 +187,9 @@ def main():
             "package(s) failed validation."
         )
 
-    packages = "\\n\\n".join(entries) + "\\n"
+    packages = "\n\n".join(entries) + "\n"
     packages_path = ROOT / "Packages"
-    packages_path.write_text(packages, encoding="utf-8", newline="\\n")
+    packages_path.write_text(packages, encoding="utf-8", newline="\n")
 
     with gzip.GzipFile(
         filename=str(ROOT / "Packages.gz"),
@@ -224,9 +224,9 @@ def main():
             )
 
     (ROOT / "Release").write_text(
-        "\\n".join(release) + "\\n",
+        "\n".join(release) + "\n",
         encoding="utf-8",
-        newline="\\n",
+        newline="\n",
     )
     print(f"Done: {len(entries)} package(s) indexed and validated.")
 
