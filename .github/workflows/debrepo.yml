@@ -1,4 +1,4 @@
-name: Build and publish DebRepo
+name: Build DebRepo APT metadata
 
 on:
   push:
@@ -12,22 +12,21 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: apt-metadata
+  group: debrepo-metadata
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Build APT metadata
+      - name: Build and validate APT metadata
         run: python3 scripts/build_repo.py
 
       - name: Commit generated metadata
@@ -36,34 +35,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add Packages Packages.gz Release
           if git diff --cached --quiet; then
-            echo "Metadata is already up to date."
+            echo "APT metadata is already up to date."
           else
             git commit -m "Automatically update APT metadata"
-            git push
+            git push origin HEAD:main
           fi
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Rebuild metadata for Pages artifact
-        run: python3 scripts/build_repo.py
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v4
-        # Pages для этого репозитория публикуется встроенным механизмом
-        # (source: Deploy from a branch). Шаг оставлен для случая, если
-        # источник будет переключён на GitHub Actions, и не валит сборку.
-        continue-on-error: true
