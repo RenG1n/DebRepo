@@ -8,6 +8,13 @@ on:
       - 'pool/**'
       - '.github/workflows/debrepo.yml'
       - 'scripts/build_repo.py'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'pool/**'
+      - '.github/workflows/debrepo.yml'
+      - 'scripts/build_repo.py'
   workflow_dispatch:
 
 permissions:
@@ -30,6 +37,7 @@ jobs:
         run: python3 scripts/build_repo.py
 
       - name: Commit generated metadata
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
